@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: default;
+}
+body {
+    background-color: black;
+}
+.texto{
+    margin: auto;
+    position: fixed;
+    text-align: center;
+    inset: 0;
+    width: 100%;
+    height: 100px;
+}
+
+.texto span{
+    margin: 0 5px;
+    display: inline-block;
+    color: white;
+    animation: desenfoque 1.5s infinite linear alternate;
+    animation-delay: calc(0.2s*var(--letra));
+}
+
+@keyframes desenfoque {
+    from {
+        filter: blur(0px);
+    }
+    to{
+        filter: blur(5px);
+    }
+}
